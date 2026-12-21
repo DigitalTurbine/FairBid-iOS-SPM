@@ -16,7 +16,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/inner-active/FMPAdapter", .exact("8.4.10")),
+        .package(url: "https://github.com/DigitalTurbine/FMPAdapter", .exact("8.5.4")),
     ],
     targets: [
         .target(
@@ -29,8 +29,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "FairBidSDK",
-            url: "https://storage.googleapis.com/gcs-fairbid-sdk-assets-prod-useast1/fairbid-sdk/ios/FairBid-iOS-SDK-3.68.1.zip",
-            checksum: "fd055685a67d13ebca7c281d5af2512efafc51bfadbd75a14be0665509a3321b"
+            url: "https://storage.googleapis.com/gcs-fairbid-sdk-assets-prod-useast1/fairbid-sdk/ios/FairBid-iOS-SDK-3.69.0.zip",
+            checksum: "c1f9c1be5febaa642dfa4c7d4a79581cfa128d13069508e180481fb89fa0fd9d"
         ),
     ]
 )
